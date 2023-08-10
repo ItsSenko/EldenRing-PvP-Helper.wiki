@@ -1,4 +1,4 @@
-# Welcome to the EldenRing-PvP-Helper wiki!
+# Welcome to the EldenRing PvP Helper wiki!
 
 This wiki is primarily for informing people of some things about the helper that people may not have realized exists!
 
