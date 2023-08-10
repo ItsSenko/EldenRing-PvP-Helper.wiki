@@ -9,6 +9,8 @@
 
   Usage: `/discord`
 
+  Example: `/discord`
+
   Has Parameters: **No**
 
   Requires Parameters: **No**
@@ -19,6 +21,8 @@
   Starts or Stops attempting to Hook to Elden Ring.
 
   Usage: `/hook state`
+
+  Example: `/hook t`
 
   Has Parameters: **Yes**
 
@@ -31,6 +35,8 @@
 
   Usage: `/set stat value`
 
+  Example: `/set hp 100`
+
   Has Parameters: **Yes**
 
   Requires Parameters: **Yes**
@@ -41,6 +47,8 @@
   Will show or hide active hitboxes.
 
   Usage: `/hitbox state`
+
+  Example: `/hitbox` or `/hitbox show`
 
   Has Parameters: **Yes**
 
@@ -53,6 +61,8 @@
 
   Usage: `/fov number`
  
+  Example: `/fov 100`
+ 
   Has Parameters: **Yes**
 
   Requires Parameters: **Yes**
@@ -64,6 +74,8 @@
 
   Usage: `/fps number`
  
+  Example: `/fps 100`
+
   Has Parameters: **Yes**
 
   Requires Parameters: **Yes**
