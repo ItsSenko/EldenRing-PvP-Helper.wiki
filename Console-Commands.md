@@ -81,3 +81,12 @@
   Requires Parameters: **Yes**
 
   Parameter Usage: the `number` parameter mostly only accepts valid Integer Values, but it will also accept the value **"reset"**. By inputting "reset" as the parameter, it will reset the fps back to its default.
+
+- ### Update Command
+  Update to the latest version.
+
+  Usage: `/update`
+
+  Has Parameters: **No**
+
+  Requires Parameters: **No**
