@@ -5,7 +5,5 @@ This wiki is primarily for informing people of some things about the helper that
 This can include things like
 - [Console Commands](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Console-Commands)
 - [Ban Protection](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Ban-Protection)
-- The Prefab Creator
-- Saving and Sharing Prefabs
-- Loading prefabs shared with you
+- [The Prefab Creator](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/The-Prefab-Creator)
 - and possibly more
