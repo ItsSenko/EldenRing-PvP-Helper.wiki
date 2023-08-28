@@ -9,6 +9,8 @@ Before you start creating a build, be sure to attach to the game.
 
 In the Prefab Creator it is similar to the ItemGib, on the right you have the normal ItemGib settings. However **Amount** is different. Changing the amount will change how many it will put into a prefab creator at once when pressing Add. (max: 10)
 
+When you have a few items added to a inventory, there is two things you can do with them. By holding left click on an item, you can drag it to rearrange its location. And by right clicking, you will delete it.
+
 For example, if you select a Dagger and then change the amount to 10, it will then Add 10 Daggers to the weapons inventory.
 
 There are 3 different types of Inventories.
