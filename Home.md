@@ -7,4 +7,5 @@ This can include things like
 - The Prefab Creator
 - Saving and Sharing Prefabs
 - Loading prefabs shared with you
+- Ban Protection
 - and possibly more
