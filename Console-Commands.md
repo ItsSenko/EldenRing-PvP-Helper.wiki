@@ -90,3 +90,57 @@
   Has Parameters: **No**
 
   Requires Parameters: **No**
+
+- ### TeamType Change Command
+  Change your team type.
+
+  Usage: `/teamtype valueInt matchBool`
+ 
+  Example: `/teamtype 16 true`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `valueInt` is the value for setting your teamtype, for example 16 is an invader. `matchBool` matches your teamtype to your chrtype.
+
+- ### ChrType Change Command
+  Change your ChrType.
+
+  Usage: `/chrtype valueInt matchBool`
+ 
+  Example: `/chrtype 16 true`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `valueInt` is the value for setting your chrtype, for example 16 is an invader. `matchBool` matches your chrtype to your teamtype.
+
+- ### NetPlayer Command
+  Set your FPS to a specified value.
+
+  Usages: `/netplayer list` `/netplayer playerName phantomAction phantomId`
+ 
+  Example: `/netplayer senko_dex setphantomcolor 70`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Explanation: This is one of the more advanced commands. This command has multiple uses, all involving NetPlayers. This command only works in a seamless 
+  co-op session. Incompatible with seamless 2.0
+
+  `/netplayer list` Lists all NetPlayers in the session.
+
+  `/netplayer name` at this stage of the command you must input a player name, if the player has a spaced in their name, replace it with an underscore. 
+  For example 'Senko Dex' should be 'senko_dex'. however `/netplayer name` requires another parameter, see below.
+
+  `/netplayer name phantomAction` requires an action, there are two available actions currently. `setphantomcolor` and `setphantomid`. Examples below.
+
+  `/netplayer name setphantomcolor phantomId` this command will open a color wheel, after selecting a color, it will override the selected players 
+  phantomId and then override the color for that phantomid.
+
+  `/netplayer name setphantomid id` this command will override the selected players phantomId.
+
+  You can see valid Phantom ID's in the Dashboard. This is all for the NetPlayer command.
