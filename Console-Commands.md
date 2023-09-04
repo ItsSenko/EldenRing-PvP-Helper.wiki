@@ -41,7 +41,13 @@
 
   Requires Parameters: **Yes**
 
-  Parameter Usage: the `stat` parameter only works for supported stats. the `value` parameter only accepts **Integer Values**. Valid **Integer Values** look like { 0, 1, 2, 3, 4 }. Invalid **Integer Values** look like { 1.1, 2.2, 0.3, "hello" }. Supported Stats Include: hp, and fp.
+  Parameter Usage: the `stat` parameter only works for supported stats. the `value` parameter only accepts **Integer Values**. Valid **Integer Values** 
+  look like { 0, 1, 2, 3, 4 }. Invalid **Integer Values** look like { 1.1, 2.2, 0.3, "hello" }. 
+
+  Supported Stats Include: { hp, fp, vigor, mind, end, str, dex, int, faith, arc}
+
+  Extra Notes: It is highly not recommended to use the command unless you know what you are doing. Editing stats can and will get you banned if not 
+  handled properly and is purely designed only for seamless co-op.
 
 - ### Hitbox Command
   Will show or hide active hitboxes.
