@@ -118,7 +118,7 @@
   Parameter Usage: `valueInt` is the value for setting your chrtype, for example 16 is an invader. `matchBool` matches your chrtype to your teamtype.
 
 - ### NetPlayer Command
-  Set your FPS to a specified value.
+  Manage things to do with NetPlayers.
 
   Usages: `/netplayer list` `/netplayer playerName phantomAction phantomId`
  
@@ -133,7 +133,7 @@
 
   `/netplayer list` Lists all NetPlayers in the session.
 
-  `/netplayer name` at this stage of the command you must input a player name, if the player has a spaced in their name, replace it with an underscore. 
+  `/netplayer name` at this stage of the command you must input a player name, if the player has a space in their name, replace it with an underscore. 
   For example 'Senko Dex' should be 'senko_dex'. however `/netplayer name` requires another parameter, see below.
 
   `/netplayer name phantomAction` requires an action, there are two available actions currently. `setphantomcolor` and `setphantomid`. Examples below.
