@@ -6,4 +6,5 @@ This can include things like
 - [Console Commands](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Console-Commands)
 - [Ban Protection](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Ban-Protection)
 - [The Prefab Creator](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/The-Prefab-Creator)
+- [The Lobby Manager](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Lobby-Manager)
 - and possibly more
