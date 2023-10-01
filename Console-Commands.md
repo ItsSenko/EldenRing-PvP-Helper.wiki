@@ -148,5 +148,8 @@
   phantomId and then override the color for that phantomid.
 
   `/netplayer name setphantomid id` this command will override the selected players phantomId.
+  
+  `netplayer name level` returns the players current level
 
+  `netplayer name stats` returns all the players stats
   You can see valid Phantom ID's in the Dashboard. This is all for the NetPlayer command.
