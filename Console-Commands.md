@@ -145,11 +145,12 @@
   `/netplayer name phantomAction` requires an action, there are two available actions currently. `setphantomcolor` and `setphantomid`. Examples below.
 
   `/netplayer name setphantomcolor phantomId` this command will open a color wheel, after selecting a color, it will override the selected players 
-  phantomId and then override the color for that phantomid.
+  phantomId and then override the color for that phantomid. You can see valid Phantom ID's in the Dashboard.
 
-  `/netplayer name setphantomid id` this command will override the selected players phantomId.
+  `/netplayer name setphantomid id` this command will override the selected players phantomId. You can see valid Phantom ID's in the Dashboard.
   
   `netplayer name level` returns the players current level
 
   `netplayer name stats` returns all the players stats
-  You can see valid Phantom ID's in the Dashboard. This is all for the NetPlayer command.
+
+  This is all for the NetPlayer command.
