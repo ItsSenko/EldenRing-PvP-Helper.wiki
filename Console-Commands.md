@@ -151,6 +151,6 @@
   
   `netplayer name level` returns the players current level
 
-  `netplayer name stats` returns all the players stats
-
+  `netplayer name stats` returns all the players stats.
+  
   This is all for the NetPlayer command.
