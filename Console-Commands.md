@@ -123,6 +123,32 @@
 
   Parameter Usage: `valueInt` is the value for setting your chrtype, for example 16 is an invader. `matchBool` matches your chrtype to your teamtype.
 
+- ### FreeCam Command
+  Enable the ability to go into free cam mode.
+
+  Usage: `/freecam` or `/freecam state`
+ 
+  Example: `/freecam true`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **No**
+
+  Parameter Usage: `state` is a bool value that will enable or disable the ability to go into free cam.
+
+- ### Menu Command
+  Open a NPC Menu.
+
+  Usage: `/menu menuName`
+ 
+  Example: `/menu respec`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `menuName` is the name of the NPC menu. This command currently supports 4 menus. `respec`, `level`, `cosmetic`, and `shop`.
+
 - ### NetPlayer Command
   Manage things to do with NetPlayers.
 
