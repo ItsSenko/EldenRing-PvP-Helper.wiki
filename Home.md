@@ -7,4 +7,5 @@ This can include things like
 - [Ban Protection](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Ban-Protection)
 - [The Prefab Creator](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/The-Prefab-Creator)
 - [The Lobby Manager](https://github.com/ItsSenko/EldenRing-PvP-Helper/wiki/Lobby-Manager)
+- [Region Manager]()
 - and possibly more
