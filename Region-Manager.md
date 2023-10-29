@@ -2,7 +2,7 @@
 ![Region Image](https://i.imgur.com/T55yXBz.png)
 
 ## What it does
-The region manager allows you to choose which region should be active and which shouldn't be. Changing your regions effects invasions when using the Near/Far invasion type.
+The Region Manager allows the user to set the available play regions, the available play regions are used for invading when using the "Near/Far" option. To set your regions you must be offline with EAC disabled and the helper must be attached to the game. When you are done setting your regions how you like, click "Save Regions". Then you can close the helper and go back online with the new saved regions. From then on, you will only be invading in the regions you have selected. However if you visit a region that you have disabled, the game will re-enable it.
 
 ## How to use
 To use the manager, you must be attached to the game and loaded into a character. The manager should update and show you all the already enabled regions by changing the continent in the top drop down. Clicking the toggle to the side of a region will Activate/Deactivate that region. Then when you are done setting your specific regions, click Save Regions. And a popup should appear telling you how many regions were saved.
