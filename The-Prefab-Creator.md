@@ -9,7 +9,7 @@ Before you start creating a build, be sure to attach to the game.
 
 In the Prefab Creator it is similar to the ItemGib, on the right you have the normal ItemGib settings. However **Amount** is different. Changing the amount will change how many it will put into a prefab creator at once when pressing Add. (max: 10)
 
-When you have a few items added to a inventory, there is two things you can do with them. By holding left click on an item, you can drag it to rearrange its location. And by right clicking, you will delete it.
+When you have a few items added to a inventory, there is two things you can do with them. By holding left click on an item, you can drag it to rearrange its location. And by middle mouse clicking, you will delete it.
 
 For example, if you select a Dagger and then change the amount to 10, it will then Add 10 Daggers to the weapons inventory.
 
@@ -19,6 +19,8 @@ There are 3 different types of Inventories.
 - Talisman
 
 All of these Inventories attempt to replicate the Elden Ring inventory. You can change which inventory you are in by clicking the drop down in the top right.
+
+What if you accidently add an item with the wrong Ash Of War to it? By right clicking you will see a edit item popup, where you can change the Ash, and infusion, as well as the level. Whenever you are done editing the item, just click save and it will update in the prefab creator.
 
 Once you have created a prefab that you are happy with, click the **Save** button. When you do this a popup will appear asking for the name of the build, name the build and then click ok. After that your prefab will be located in the dropdown in the top middle. Click on your prefab and everything you made will show up again. To give you all the items in your prefab click **Load** while attached to the game.
 
