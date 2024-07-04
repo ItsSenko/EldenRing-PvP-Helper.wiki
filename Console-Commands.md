@@ -139,15 +139,15 @@
 - ### Menu Command
   Open a NPC Menu.
 
-  Usage: `/menu menuName`
+  Usage: `/menu menuName/address startId endId`
  
-  Example: `/menu respec`
+  Example: `/menu shop 0 9999999`
 
   Has Parameters: **Yes**
 
   Requires Parameters: **Yes**
 
-  Parameter Usage: `menuName` is the name of the NPC menu. This command currently supports 4 menus. `respec`, `level`, `cosmetic`, and `shop`.
+  Parameter Usage: `menuName` works for all menus in the misc tab. Just put in the first word of the menu and it will work, except for shops. You can also put your own custom address offset for a different menu if you have one. The `startId` and `endId` are for shops which tell it what items to hold 0-9999999 is every item in every shop for example.
 
 - ### NetPlayer Command
   Manage things to do with NetPlayers.
@@ -180,3 +180,29 @@
   `netplayer name stats` returns all the players stats.
   
   This is all for the NetPlayer command.
+
+- ### MassGib Command
+  Gives you every item in a specified category.
+
+  Usage: `/massgib categoryName amount upgradeLevel`
+ 
+  Example: `/massgib dlcweapons 1 25`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `categoryName` is the names shown in the Items tab Item Give. the name must have no spaces to work. `amount` is for items that are stackable. `upgradeLevel` is for any item that is upgradeable. You can also find a list of all category names [here](https://github.com/ItsSenko/EldenRing-PvP-Helper/blob/dlc/PvP%20Helper/Resources/ItemCategories.txt).
+
+- ### Format Command
+  Formats pre-v1.7.0-beta build format to post-v1.7.0-beta build format.
+
+  Usage: `/format buildName`
+ 
+  Example: `/format simpleStrengthBuild`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `buildName` is the name of your build in your Builds folder without any spaces.
