@@ -206,3 +206,16 @@
   Requires Parameters: **Yes**
 
   Parameter Usage: `buildName` is the name of your build in your Builds folder without any spaces.
+
+- ### Settings Command
+  Allows manually setting a Setting.
+
+  Usage: `/settings settingName value` or `/settings list`
+ 
+  Example: `/settings AutoUpdate true`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `settingName` is the setting you want to change, you can get all setting names by typing `list` instead of a setting name. Using `list` will show all settings as well as to what they are currently set to.
