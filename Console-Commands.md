@@ -219,3 +219,16 @@
   Requires Parameters: **Yes**
 
   Parameter Usage: `settingName` is the setting you want to change, you can get all setting names by typing `list` instead of a setting name. Using `list` will show all settings as well as to what they are currently set to.
+
+- ### Special Effects Command
+  Add or Remove special effects
+
+  Usage: `/sfx add/del id`
+ 
+  Example: `/sfx add 3160`
+
+  Has Parameters: **Yes**
+
+  Requires Parameters: **Yes**
+
+  Parameter Usage: `id` is the id that is connected to the special effect in `SpEffectParam`. In the example the id `3160` puts fire on your right handed weapon.
